@@ -57,6 +57,7 @@ const sidebars: SidebarsConfig = {
         "extractors/jobindex",
         "extractors/seek",
         "extractors/freehire",
+        "extractors/eurojobs",
         "extractors/manual",
         "extractors/ukvisajobs",
       ],
@@ -80,7 +81,11 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Reference / FAQ",
-      items: ["reference/faq", "reference/documentation-style-guide"],
+      items: [
+        "reference/faq",
+        "reference/documentation-style-guide",
+        "reference/llm-json-responses",
+      ],
     },
   ],
 };
